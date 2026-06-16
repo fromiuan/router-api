@@ -1,0 +1,37 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+logs/
+*.log
+
+# Go build outputs
+router-api
+bin/
+dist/
+*.exe
+*.out
+*.test
+coverage.out
+
+# Go workspace / local env
+go.work
+go.work.sum
+.env
+.env.*
+
+# Temporary files
+.tmp/
+tmp/
+*.tmp
+
+# Frontend dependencies and build outputs
+web/node_modules/
+web/dist/
+web/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

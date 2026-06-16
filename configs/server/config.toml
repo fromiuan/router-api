@@ -1,0 +1,34 @@
+[server.http]
+    port = 9988
+    Mode = "debug"
+
+[server.governor]
+    port = 9755
+    enableLocalMainIP = true
+
+[pgsql]
+    [pgsql.routerdb]
+        dialect = "postgres"
+        dsn = "user=root password=admmin host=192.168.1.14 port=5432 dbname=router sslmode=disable TimeZone=Asia/Shanghai"
+        rawDebug = true
+
+[logger.default]
+    level = "debug"
+    writer = "stdout"
+    enableAddCaller = true
+    callerSkip = 2
+
+[logger.ego]
+writer = "stdout"
+
+[scanner]
+    workspace = "/tmp/router-scanner"
+    maxWorkers = 4
+    cloneTimeout = "60s"
+    parseTimeout = "30s"
+
+[export]
+    maxRows = 20000
+
+[trace]
+    enable = false
